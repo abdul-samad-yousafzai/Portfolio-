@@ -3,14 +3,14 @@ import './globals.css';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import LiveBackground from '@/components/LiveBackground';
-
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000';
+import { siteUrl } from '@/lib/site';
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: { default: 'Abdul Samad — Portfolio & Research', template: '%s | Abdul Samad' },
   description:
     'Personal portfolio and research platform of Abdul Samad, Computer Science student, researcher and software developer.',
+  verification: { google: process.env.GOOGLE_SITE_VERIFICATION },
   openGraph: {
     title: 'Abdul Samad — Portfolio & Research',
     description: 'Computer Science student, researcher and software developer.',
